@@ -1,0 +1,46 @@
+1000, Breakfast: Oatmeal with Banana, Lunch: Grilled Chicken Salad, Dinner: Tofu Stir-Fry, Snack 1: Greek Yogurt, Snack 2: Apple
+1000, Breakfast: 2 Scrambled Eggs & Spinach, Lunch: Tuna Lettuce Wraps, Dinner: Baked Cod with Asparagus, Snack 1: Cottage Cheese, Snack 2: Berries
+1100, Breakfast: Greek Yogurt Parfait, Lunch: Turkey & Veggie Soup, Dinner: Grilled Tilapia & Broccoli, Snack 1: Hard-Boiled Egg, Snack 2: Orange
+1100, Breakfast: Egg White Omelet, Lunch: Chicken Caesar Salad (Light Dressing), Dinner: Zucchini Noodles with Turkey Marinara, Snack 1: String Cheese, Snack 2: Strawberries
+1200, Breakfast: Berry Protein Smoothie, Lunch: Quinoa & Black Bean Salad, Dinner: Herb Roasted Chicken & Green Beans, Snack 1: Almonds (10), Snack 2: Pear
+1200, Breakfast: Whole Wheat Toast with Poached Egg, Lunch: Lentil Soup & Side Salad, Dinner: Shrimp Stir-Fry with Mixed Veggies, Snack 1: Skyr Yogurt, Snack 2: Kiwi
+1300, Breakfast: Overnight Oats with Chia Seeds, Lunch: Turkey Wrap in Spinach Tortilla, Dinner: Baked Salmon & Roasted Brussels Sprouts, Snack 1: Edamame, Snack 2: Apple Slices
+1300, Breakfast: Veggie Frittata (2 Eggs), Lunch: Grilled Chicken & Cucumber Bowl, Dinner: Lean Beef & Broccoli Stir-Fry, Snack 1: Rice Cakes with Hummus, Snack 2: Grapes
+1400, Breakfast: Cottage Cheese & Pineapple Bowl, Lunch: Mediterranean Chickpea Salad, Dinner: Turkey Meatballs with Roasted Carrots, Snack 1: Protein Shake, Snack 2: Banana
+1400, Breakfast: Peanut Butter Banana Toast, Lunch: Chicken Noodle Soup & Crackers, Dinner: Pork Tenderloin with Sweet Potato, Snack 1: Greek Yogurt, Snack 2: Dark Chocolate Square
+1500, Breakfast: Avocado Toast with Egg, Lunch: Turkey Sandwich, Dinner: Chicken and Rice, Snack 1: Apple with Peanut Butter, Snack 2: Greek Yogurt
+1500, Breakfast: Protein Pancakes with Berries, Lunch: Tuna Salad on Whole Grain Bread, Dinner: Teriyaki Salmon with Jasmine Rice, Snack 1: Mixed Nuts, Snack 2: Cottage Cheese
+1600, Breakfast: Scrambled Eggs with Whole Wheat Toast, Lunch: Chicken Burrito Bowl (Light Rice), Dinner: Lemon Herb Chicken & Quinoa, Snack 1: Hummus & Carrots, Snack 2: Greek Yogurt
+1600, Breakfast: Spinach & Feta Omelet, Lunch: Roast Beef & Cheddar Sandwich, Dinner: Baked Cod with Garlic Mashed Potatoes, Snack 1: Protein Bar, Snack 2: Apple
+1700, Breakfast: Oatmeal with Eggs, Lunch: Turkey Sandwich, Dinner: Chicken with Brown Rice, Snack 1: Greek Yogurt, Snack 2: Apple with Peanut Butter
+1700, Breakfast: Breakfast Burrito (Eggs, Black Beans, Salsa), Lunch: Grilled Chicken Panini, Dinner: Shrimp Scampi with Whole Wheat Pasta, Snack 1: Trail Mix, Snack 2: Banana
+1800, Breakfast: Greek Yogurt with Granola & Honey, Lunch: Salmon Poke Bowl, Dinner: Beef Fajitas with Corn Tortillas, Snack 1: Cottage Cheese & Peaches, Snack 2: Almonds
+1800, Breakfast: 3 Eggs, Turkey Bacon & Toast, Lunch: Chicken Pesto Wrap, Dinner: Tofu & Vegetable Curry with Basmati Rice, Snack 1: Protein Shake, Snack 2: Orange
+1900, Breakfast: Avocado Toast with Egg, Lunch: Grilled Chicken Salad, Dinner: Steak Stir-Fry, Snack 1: Yogurt and Granola, Snack 2: Banana
+1900, Breakfast: Bagel with Cream Cheese & Smoked Salmon, Lunch: Pulled Chicken BBQ Sandwich, Dinner: Pork Chops with Roasted Potatoes, Snack 1: Apple & Almond Butter, Snack 2: String Cheese
+2000, Breakfast: Peanut Butter Oatmeal with Whey Protein, Lunch: Turkey & Avocado Club Sandwich, Dinner: Grilled Sirloin with Baked Potato & Broccoli, Snack 1: Greek Yogurt, Snack 2: Trail Mix
+2000, Breakfast: Veggie & Cheese Omelet with Hash Browns, Lunch: Chicken Shawarma Bowl with Hummus, Dinner: Baked Ziti with Turkey Sausage, Snack 1: Banana with Peanut Butter, Snack 2: Dark Chocolate
+2100, Breakfast: Beef and Spinach Breakfast Sandwich, Lunch: Grilled Chicken Salad, Dinner: Spaghetti with Ground Beef, Snack 1: Yogurt and Granola, Snack 2: Banana Bread
+2100, Breakfast: French Toast with Maple Syrup & Eggs, Lunch: Buffalo Chicken Wrap, Dinner: Salmon with Wild Rice & Asparagus, Snack 1: Protein Smoothie, Snack 2: Mixed Nuts
+2200, Breakfast: 3-Egg Scramble with Cheese & Bagel, Lunch: Steak & Black Bean Burrito, Dinner: Chicken Alfredo with Broccoli, Snack 1: Cottage Cheese & Berries, Snack 2: Peanut Butter Crackers
+2200, Breakfast: Protein Waffles with Strawberries, Lunch: Tuna Melt & Tomato Soup, Dinner: Lamb Kebabs with Couscous & Tzatziki, Snack 1: Greek Yogurt, Snack 2: Apple
+2300, Breakfast: Egg and Cheese Sandwich, Lunch: Chicken Rice Bowl, Dinner: Beef Pasta, Snack 1: Greek Yogurt, Snack 2: Peanut Butter Banana
+2300, Breakfast: Chorizo & Egg Breakfast Tacos, Lunch: Italian Sub Sandwich, Dinner: Honey Garlic Chicken Thighs with Fried Rice, Snack 1: Protein Bar, Snack 2: Trail Mix
+2400, Breakfast: Steak & Eggs with Toast, Lunch: Double Chicken Chipotle Bowl, Dinner: Salmon Teriyaki with Noodles, Snack 1: Chocolate Milk & Banana, Snack 2: Almonds
+2400, Breakfast: Loaded Oatmeal (PB, Banana, Chia, Honey), Lunch: Turkey Bacon Ranch Wrap, Dinner: Beef Stroganoff over Egg Noodles, Snack 1: Greek Yogurt Parfait, Snack 2: Pretzels & Hummus
+2500, Breakfast: Oatmeal with Eggs, Lunch: Chicken Wrap, Dinner: Steak and Rice, Snack 1: Greek Yogurt, Snack 2: Banana with Peanut Butter
+2500, Breakfast: Everything Bagel with Eggs, Bacon & Cheese, Lunch: BBQ Pulled Pork Sandwich & Coleslaw, Dinner: Chicken Parmesan with Spaghetti, Snack 1: Mass Gainer Smoothie, Snack 2: Mixed Nuts
+2600, Breakfast: Avocado Toast with Egg, Lunch: Grilled Chicken Salad, Dinner: Steak Stir-Fry, Snack 1: Beef Jerky Trail Mix, Snack 2: Banana Bread
+2600, Breakfast: Pancakes, Scrambled Eggs & Sausage, Lunch: Chicken Philly Cheesesteak, Dinner: Grilled Ribeye with Loaded Baked Potato, Snack 1: Greek Yogurt & Granola, Snack 2: Peanut Butter Toast
+2700, Breakfast: Beef and Spinach Breakfast Sandwich, Lunch: Grilled Chicken Salad, Dinner: Spaghetti with Ground Beef, Snack 1: Yogurt and Granola, Snack 2: Banana Bread
+2700, Breakfast: 4-Egg Omelet with Toast & Avocado, Lunch: Double Turkey & Cheese Sub, Dinner: Beef Lasagna with Garlic Bread, Snack 1: Protein Shake with Oats, Snack 2: Trail Mix
+2800, Breakfast: Oatmeal with Banana, Lunch: Chicken Wrap, Dinner: Beef Pasta, Snack 1: Greek Yogurt, Snack 2: Peanut Butter Toast
+2800, Breakfast: Breakfast Skillet (Potatoes, Eggs, Sausage, Cheese), Lunch: Teriyaki Chicken & Double Rice Bowl, Dinner: Pork Ribs with Mac & Cheese, Snack 1: Smoothie with Peanut Butter, Snack 2: Banana Bread
+2900, Breakfast: Egg and Cheese Breakfast Sandwich, Lunch: Turkey Wrap, Dinner: Salmon with Potatoes, Snack 1: Trail Mix, Snack 2: Fruit and Yogurt
+2900, Breakfast: Waffles with Peanut Butter & 3 Eggs, Lunch: Carne Asada Burrito with Guacamole, Dinner: Creamy Tuscan Chicken Pasta, Snack 1: Cottage Cheese & Pineapple, Snack 2: Mixed Nuts
+3000, Breakfast: 4 Eggs, 2 Slices Toast, Avocado & Bacon, Lunch: Double Chicken & Rice Bowl with Beans, Dinner: 10oz Ribeye Steak, Sweet Potato & Asparagus, Snack 1: Peanut Butter Banana Smoothie, Snack 2: Greek Yogurt & Granola
+3100, Breakfast: Loaded Breakfast Burrito & Hash Browns, Lunch: Meatball Sub & Chips, Dinner: Salmon, Quinoa & Avocado Salad, Snack 1: Protein Bar & Trail Mix, Snack 2: Chocolate Milk
+3200, Breakfast: 3 Pancakes, 4 Eggs & Turkey Sausage, Lunch: Steak Quesadilla with Rice & Beans, Dinner: Chicken Alfredo Pasta with Garlic Bread, Snack 1: PB&J Sandwich, Snack 2: Greek Yogurt
+3300, Breakfast: Bagel with Cream Cheese, 4 Eggs & Fruit, Lunch: Pulled Pork Bowl with Double Rice, Dinner: Beef Burgers (2) with Roasted Potatoes, Snack 1: Mass Shake (Oats, PB, Banana, Milk), Snack 2: Almonds
+3400, Breakfast: Steak, 4 Eggs & 2 Slices Buttered Toast, Lunch: Chicken Parm Sub & Side Salad, Dinner: Shepherd's Pie with Dinner Rolls, Snack 1: Trail Mix & Beef Jerky, Snack 2: Yogurt Parfait
+3500, Breakfast: 4 Waffles with Syrup, 4 Eggs & Bacon, Lunch: Double Steak Burrito with Cheese & Guac, Dinner: Spaghetti & Meatballs with Garlic Bread, Snack 1: Peanut Butter Banana Protein Shake, Snack 2: Granola & Whole Milk
